@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Thin",
+    "value": "font-thin"
+  },
+  {
+    "label": "Extra Light",
+    "value": "font-extralight"
+  },
+  {
+    "label": "Light",
+    "value": "font-light"
+  },
+  {
+    "label": "Normal",
+    "value": "font-normal"
+  },
+  {
+    "label": "Medium",
+    "value": "font-medium"
+  },
+  {
+    "label": "Semi Bold",
+    "value": "font-semibold"
+  },
+  {
+    "label": "Bold",
+    "value": "font-bold"
+  },
+  {
+    "label": "Extra Bold",
+    "value": "font-extrabold"
+  },
+  {
+    "label": "Black",
+    "value": "font-black"
+  }
+]
